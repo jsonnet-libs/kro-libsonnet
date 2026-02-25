@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url>
+         <loc>https://jsonnet-libs.github.io/kro-libsonnet/</loc>
+         <lastmod>2026-02-25</lastmod>
+    </url>
+    <url>
+         <loc>https://jsonnet-libs.github.io/kro-libsonnet/0.8/</loc>
+         <lastmod>2026-02-25</lastmod>
+    </url>
+    <url>
+         <loc>https://jsonnet-libs.github.io/kro-libsonnet/0.8/kro/</loc>
+         <lastmod>2026-02-25</lastmod>
+    </url>
+    <url>
+         <loc>https://jsonnet-libs.github.io/kro-libsonnet/0.8/kro/v1alpha1/</loc>
+         <lastmod>2026-02-25</lastmod>
+    </url>
+    <url>
+         <loc>https://jsonnet-libs.github.io/kro-libsonnet/0.8/kro/v1alpha1/resourceGraphDefinition/</loc>
+         <lastmod>2026-02-25</lastmod>
+    </url>
+</urlset>
